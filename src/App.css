@@ -1,0 +1,26 @@
+.app-container {
+  background: #f84b4b;
+  min-height: 100px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center; 
+}
+
+.app-title {
+  text-align: center;
+  font-size: 35px;
+  margin-bottom: 20px;
+  border-style: groove;
+  background-color:rgb(218, 112, 144);
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); 
+  gap: 100px;           
+  width: 110%;
+  max-width: 1000px;   
+    background: #f84b4b;
+
+}
